@@ -9,12 +9,12 @@ int main(){
 
     printf("Revenue report for the first quarter\n");
 
-    printf("| %5s | %5s | %5s | %10s |\n","Month","Expanses","Revenues","Return on investment");
+    printf("| %10s | %10s | %10s | %20s |\n","Month","Expanses","Revenues","Return on investment");
 
-    printf("|-------|-------|-------|------------|\n");
+    printf("|------------|------------|------------|----------------------|\n");
 
     for(int i=0;i<4;i++){
-        printf("| %5s | %fs | %5f | %10f|\n", months[i], expanses[i], revenues[i], revenues[i]-expanses[i]);
+        printf("| %10s | %10.2f | %10.2f | %14.2f       |\n", months[i], expanses[i], revenues[i], revenues[i]-expanses[i]);
     }
 
 
