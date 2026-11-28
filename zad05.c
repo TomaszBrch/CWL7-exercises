@@ -53,11 +53,14 @@ int main(){
     printf("Wyczyszczenie bitu: \n");
     int_to_bin(42 & ~(1u << 3));
 
+    printf("Demonstracja flag\n");
+
     unsigned int flags = 0;
 
     flags |= FLAG_A;
     flags |= FLAG_C;
 
+    
     int_to_bin(flags);
 
     printf("FLAG_A: %s\n", (flags & FLAG_A) ? "set" : "clear");
